@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrice de Défiance Matériel — Ouvrage de Nassima Haned</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="site-wrapper">
+
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar">
+    <div class="sidebar-brand">Matrice de Défiance Matériel</div>
+    <div class="sidebar-author">Nassima Haned</div>
+    <nav class="sidebar-nav">
+        <h4>Navigation</h4>
+        <a href="index.html" class="active"><span class="ch-num">&#9758;</span> Préambule</a>
+        <a href="chapitres/sommaire.html"><span class="ch-num">&#9776;</span> Sommaire</a>
+
+        <h4>Partie I — Fondements</h4>
+        <a href="chapitres/ch01-introduction.html"><span class="ch-num">1</span> Introduction</a>
+        <a href="chapitres/ch02-formalisation.html"><span class="ch-num">2</span> Formalisation de la matrice</a>
+        <a href="chapitres/ch03-degradation.html"><span class="ch-num">3</span> Dégradation matérielle</a>
+        <a href="chapitres/ch04-probabilite.html"><span class="ch-num">4</span> Probabilité de défaillance</a>
+
+        <h4>Partie II — Applications</h4>
+        <a href="chapitres/ch05-fuite.html"><span class="ch-num">5</span> Fuite et nappe</a>
+        <a href="chapitres/ch06-incendie.html"><span class="ch-num">6</span> Incendie de nappe</a>
+        <a href="chapitres/ch07-assemblage.html"><span class="ch-num">7</span> Assemblage du risque</a>
+        <a href="chapitres/ch08-validation.html"><span class="ch-num">8</span> Validation bayésienne</a>
+
+        <h4>Partie III — Extension</h4>
+        <a href="chapitres/ch09-reseau-bayesien.html"><span class="ch-num">9</span> Réseau bayésien BPCS</a>
+        <a href="chapitres/ch10-detection.html"><span class="ch-num">10</span> Détection et défense dynamique</a>
+        <a href="chapitres/ch11-matrice-vivante.html"><span class="ch-num">11</span> Matrice vivante</a>
+
+        <h4>Annexes</h4>
+        <a href="chapitres/annexe-bibliographie.html"><span class="ch-num">A</span> Bibliographie</a>
+        <a href="chapitres/annexe-code.html"><span class="ch-num">B</span> Code Python</a>
+        <a href="chapitres/annexe-index.html"><span class="ch-num">C</span> Index des équations</a>
+    </nav>
+</aside>
+
+<!-- ===== MAIN ===== -->
+<main class="main">
+
+<!-- Header -->
+<header class="page-header">
+    <h1>Matrice de Défiance Matériel</h1>
+    <p>Une approche bayésienne du diagnostic industriel par groupement des défaillances communes</p>
+</header>
+
+<div class="content">
+
+<!-- Avertissement -->
+<div class="alert">
+    <h4>&#9888; Avertissement général</h4>
+    <p>Ce document est un <strong>ouvrage de recherche et de réflexion méthodologique</strong>. Il ne constitue en aucun cas une norme, une réglementation, une procédure opérationnelle ou un mode d'emploi destiné à être appliqué directement sur une installation industrielle sans expertise préalable.</p>
+    <p>L'application des méthodes, modèles, formules et codes informatiques décrits dans ce document relève de la <strong>seule responsabilité du professionnel qualifié</strong> qui les utilise, et doit être systématiquement validée par les instances compétentes de l'installation concernée.</p>
+</div>
+
+<!-- Présentation -->
+<div class="section">
+    <h2>Présentation de l'ouvrage</h2>
+    <p>Cet ouvrage propose une <strong>matrice de défiance matériel</strong> fondée sur l'inférence bayésienne inverse, permettant de diagnostiquer l'état de dégradation d'un parc d'équipements industriels tout en prenant en compte les <strong>défaillances communes</strong> (Common Cause Failures, CCF) entre groupes d'équipements.</p>
+    <p>La contribution centrale consiste à transformer un problème de diagnostic inverse (on observe des symptômes, on cherche les causes) en un problème matriciel calculable, avec une complexité maîtrisée par approximation hybride.</p>
+
+    <div class="box">
+        <div class="box-label">Thèse centrale</div>
+        <p>La dégradation matérielle d'une installation industrielle n'est pas une collection de défaillances indépendantes. C'est un <strong>système couplé</strong> où la défaillance d'un équipement peut être corrélée à celle d'un autre par des facteurs communs (environnement, maintenance, conception, âge). La matrice de défiance formalise ce couplage et permet un diagnostic probabiliste en temps réel.</p>
+    </div>
+</div>
+
+<!-- Cas d'étude -->
+<div class="section">
+    <h2>Cas d'étude : Unité Alpha</h2>
+    <p>Tout au long de cet ouvrage, les modèles sont appliqués à un cas d'étude unique et traçable :</p>
+    <ul>
+        <li><strong>Réservoir atmosphérique vertical</strong> de 30 m³ stockant de l'essence automobile</li>
+        <li><strong>Pompe centrifuge</strong> P-101</li>
+        <li><strong>Vannes</strong> V-101 / V-102, ligne DN 50</li>
+        <li><strong>Bac de rétention</strong> de 35 m³</li>
+    </ul>
+    <p>Chaque chapitre comporte deux volets : <strong>théorie</strong> et <strong>application numérique</strong> sur le cas Alpha, avec données réalistes et section de validation.</p>
+</div>
+
+<!-- Structure -->
+<div class="section">
+    <h2>Structure de l'ouvrage</h2>
+    <table>
+        <tr><th>Partie</th><th>Chapitres</th><th>Objet</th></tr>
+        <tr><td><strong>I — Fondements</strong></td><td>1 à 4</td><td>Formalisation, dégradation, probabilité, méthode bayésienne inverse</td></tr>
+        <tr><td><strong>II — Applications</strong></td><td>5 à 8</td><td>Fuite, incendie, assemblage du risque, validation sur cas Alpha</td></tr>
+        <tr><td><strong>III — Extension</strong></td><td>9 à 11</td><td>Réseau bayésien BPCS, détection dynamique, matrice vivante et base de données changeante</td></tr>
+        <tr><td><strong>Annexes</strong></td><td>A à C</td><td>Bibliographie, code Python, index des équations et tableaux</td></tr>
+    </table>
+</div>
+
+<!-- Comment lire -->
+<div class="section">
+    <h2>Comment utiliser cet ouvrage</h2>
+    <ul>
+        <li><strong>Lecteur curieux</strong> : commencez par le Chapitre 1 (Introduction) et le cas Alpha. Les équations sont accompagnées de leur interprétation physique.</li>
+        <li><strong>Praticien</strong> : consultez directement le chapitre correspondant à votre problème. Chaque chapitre est autonome avec sa section de validation.</li>
+        <li><strong>Chercheur</strong> : lisez la Partie I pour la formalisation originale, et la Partie III pour les extensions (réseau bayésien, matrice vivante).</li>
+        <li><strong>Codeur</strong> : l'Annexe B contient les scripts Python complets, reproductibles, avec jeux de données.</li>
+    </ul>
+    <div class="alert alert-success">
+        <h4>&#9758; Traçabilité</h4>
+        <p>Chaque chapitre comporte une section <strong>Validation</strong> confrontant la prédiction du modèle à une mesure réelle ou réaliste. Les scripts Python sont versionnés et disponibles en open source. Le lecteur est invité à réexécuter les calculs, modifier les paramètres, et vérifier par lui-même.</p>
+    </div>
+</div>
+
+<!-- Navigation vers sommaire -->
+<div class="chapter-nav">
+    <span></span>
+    <a href="chapitres/sommaire.html">Sommaire complet &#8594;</a>
+</div>
+
+</div>
+
+<footer class="site-footer">
+    <p>Ouvrage de Nassima Haned — Matrice de Défiance Matériel</p>
+    <p>Licence CC BY-NC-ND 4.0 — Document de recherche, non une procédure opérationnelle</p>
+</footer>
+
+</main>
+</div>
+</body>
+</html>
